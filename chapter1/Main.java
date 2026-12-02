@@ -3,6 +3,8 @@
 // no proggming comments are ignored by the compiler
 
 package chapter1;
+import java.util.*; //day 7
+//Yung sa asterisk sir no basta existing? Yes
 
 //magkaiba po ba yung package sa library?
 //library are collection of packages made by other programmers
@@ -26,6 +28,10 @@ public class Main{
         toy1.price = 4500;
         toy1.quantity = 12;
         System.out.println();
-        
+// day 7
+        Random r = new Random();
+        System.out.println(r.nextInt(100));
+        ArrayList al = new ArrayList<>();
+        Date date1 = new Date();
     }
 }
