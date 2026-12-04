@@ -17,7 +17,7 @@ public class PrimitivesLesson {
 
          int binary = 0B101;
          int hexa = 0x1a;
-         int octal = 013;
+         int octal = 014;
          System.out.println(octal);
     }
 }
