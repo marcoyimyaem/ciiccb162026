@@ -33,7 +33,7 @@ class ClassZ {
 
 class OptionalExceptionList{
     void noException(){}
-    void oneException()throws RuntimeException{
+    void oneException() throws RuntimeException{
 
     }
     void twoOrMoreException()throws RuntimeException, MatchException, ArithmeticException{
