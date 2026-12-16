@@ -1,5 +1,6 @@
 package otherFolder;
 import chapter1.*;
+import chapter4.AccessModifier;
 
 public class SunFlower {
     public static void main(String[] args) {

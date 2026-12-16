@@ -25,7 +25,7 @@ public class ReturnType {
         System.out.println("Good Morning you are now "+ rt.getAge()+" years old");
         int y = 123230,z = 1;
         System.out.println("is the value "+y+" even number?: "+rt.oddOrEven(y));
-        System.out.println("a = "+y+"\nb = "+z+"\na + b = "+rt.addTwoNumbers(y, z));
+
     }
 }
 
