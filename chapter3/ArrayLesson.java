@@ -3,6 +3,9 @@ import java.util.*;
 public class ArrayLesson {
     public static void main(String...  args  ) {
         int [] i = new int[3];
+        // int... po = new int...; 
+        Integer integ = new Integer(21);
+        integ.
         int[] numbers2 = new int[]{1,54,75}; 
         int[] numbers3 = {1,54,75};
         Student[] batch2 = {new Student(),new Student(),new Student(),new Student(),null};
