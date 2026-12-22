@@ -40,3 +40,14 @@ class OptionalExceptionList{
         
     }
 }
+
+interface CanHeal{
+    void canHeallAll();
+    default void canHealAnimals(){
+
+    }
+}
+
+abstract final class Moose{
+    abstract final void canJump();
+}
